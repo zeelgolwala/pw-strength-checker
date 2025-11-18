@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>PassWord Strength Checker</h2>
+        <div class="input-group">
+            <input type="password" id="password" placeholder="enter your password/"> <span
+                class="material-symbols-outlined" id="togglepassword">
+                visibility
+            </span>
+
+
+        </div>
+        <div id="Strengthtext" class="strength"> Type a password </div>
+        <div class="rules"></div>
+        <p id="rule-length" class="invalid">Minimum 8 character</p>
+        <p id="rule-upper" class="invalid">At least one uppar case letter(A-Z)</p>
+
+        <p id="rule-number" class="invalid">At least number(0-9)</p>
+        <p id="rule-symbol" class="invalid">At least special character(@#$%^&*)</p>
+
+
+
+
+    </div>
+    <script src="./app.js"></script>
+
+</body>
+
+</html>
